@@ -31,20 +31,19 @@
   <launchable type="desktop-id">org.jflap.JFLAP.desktop</launchable>
   <screenshots>
     <screenshot type="default">
-      <image>
-        https://raw.githubusercontent.com/reisaraujo-miguel/flathub/jflap/images/finite-automaton.png</image>
+      <image>https://raw.githubusercontent.com/flathub/org.jflap.JFLAP/6e323550f9adeafb53923431265f260b109bd5f4/images/finite-automaton.png</image>
       <caption>Finite automaton simulation</caption>
     </screenshot>
     <screenshot>
-      <image>https://raw.githubusercontent.com/reisaraujo-miguel/flathub/jflap/images/turing.png</image>
+      <image>https://raw.githubusercontent.com/flathub/org.jflap.JFLAP/6e323550f9adeafb53923431265f260b109bd5f4/images/turing.png</image>
       <caption>Turing machine editor</caption>
     </screenshot>
     <screenshot>
-      <image>https://raw.githubusercontent.com/reisaraujo-miguel/flathub/jflap/images/menu.png</image>
+      <image>https://raw.githubusercontent.com/flathub/org.jflap.JFLAP/6e323550f9adeafb53923431265f260b109bd5f4/images/menu.png</image>
       <caption>Main menu options</caption>
     </screenshot>
     <screenshot>
-      <image>https://raw.githubusercontent.com/reisaraujo-miguel/flathub/jflap/images/grammar.png</image>
+      <image>https://raw.githubusercontent.com/flathub/org.jflap.JFLAP/6e323550f9adeafb53923431265f260b109bd5f4/images/grammar.png</image>
       <caption>Grammar editor</caption>
     </screenshot>
   </screenshots>
