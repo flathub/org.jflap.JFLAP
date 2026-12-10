@@ -9,9 +9,11 @@
 
   <metadata_license>CC0-1.0</metadata_license>
   <project_license>LicenseRef-proprietary=https://www2.cs.duke.edu/csed/jflap/jflaptmp/july27-18/license.html</project_license>
-  <url type="homepage">https://www.jflap.org/</url>
+  <url type="homepage">https://www.jflap.org</url>
   <url type="help">https://www.jflap.org/tutorial/</url>
   <url type="contact">https://www.jflap.org/contactinfo.html</url>
+  <launchable type="desktop-id">org.jflap.JFLAP.desktop</launchable>
+  <content_rating type="oars-1.1" />
 
   <description>
     <p>
@@ -22,13 +24,8 @@
       as converting an NFA to a DFA to a minimal state DFA to a regular expression or regular
       grammar.
     </p>
-    <p>
-      NOTE: This Flatpak is unofficial and not supported by JFLAP developers. Find officially
-      supported jar files on jflap.org.
-    </p>
   </description>
 
-  <launchable type="desktop-id">org.jflap.JFLAP.desktop</launchable>
   <screenshots>
     <screenshot type="default">
       <image>https://raw.githubusercontent.com/flathub/org.jflap.JFLAP/6e323550f9adeafb53923431265f260b109bd5f4/images/finite-automaton.png</image>
@@ -47,8 +44,6 @@
       <caption>Grammar editor</caption>
     </screenshot>
   </screenshots>
-
-  <content_rating type="oars-1.1" />
 
   <releases>
     <release version="7.1" date="2018-7-27" />
